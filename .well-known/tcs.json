@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "minipaint",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": ["productivity", "image-editor", "photo", "layers", "graphics"],
+  "suggestedName": "minipaint",
+  "name": {
+    "ja": "miniPaint",
+    "en": "miniPaint"
+  },
+  "description": {
+    "ja": "レイヤー編集、各種フィルタ、色調補正、描画ツールを備えたブラウザ完結型のオープンソース画像エディタです。PNG や JPEG、WebP、AVIF、GIF 形式の編集と書き出しに対応します。",
+    "en": "An open-source browser-based photo and layer image editor with filters, color adjustments, drawing tools, and export support for PNG, JPEG, WebP, AVIF, and GIF."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "images/favicon.png"
+}
